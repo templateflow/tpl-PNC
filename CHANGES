@@ -1,3 +1,11 @@
+## Wed Dec  9 00:00:00 2026 - coordinate codes; mask storage
+The sform and qform of all 12 images now carry code 5 (template) instead of 1 (scanner): their
+coordinates are those of the PNC template itself. scripts/set_xform_codes.py changes only those
+two header fields.
+The two masks (desc-brain and desc-BrainCerebellumExtraction) are stored as uint8 without
+scaling instead of float32 (scripts/set_storage.py), the storage of every TemplateFlow mask;
+their values, 0 and 1, are the same. The other images keep their data bit for bit.
+
 
 1.0.0 2018-12-15
 
