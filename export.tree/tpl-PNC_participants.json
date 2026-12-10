@@ -1,0 +1,17 @@
+{
+  "participant_id": {
+    "Description": "The participant: sub- and the letters and digits of source_id."
+  },
+  "source_id": {
+    "Description": "The identifier of the participant in the source data."
+  },
+  "scan_id": {
+    "Description": "The PNC identifier of the participant's scan averaged into the template."
+  },
+  "age": {
+    "Description": "The age of the participant (n/a: the PNC shares ages under dbGaP's controlled access)."
+  },
+  "sex": {
+    "Description": "The sex of the participant (n/a: the PNC shares it under dbGaP's controlled access)."
+  }
+}
