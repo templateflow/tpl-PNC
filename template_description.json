@@ -13,25 +13,27 @@
     "Qiu H",
     "Mentch FD",
     "Chiavacci R",
-    "Sleiman PM",
+    "Sleiman PMA",
     "Gur RC",
     "Hakonarson H",
     "Gur RE"
   ],
-  "BIDSVersion": "1.1.0",
+  "BIDSVersion": "1.11.0",
   "Curators": [
     "Ciric R"
   ],
   "Identifier": "PNC",
-  "License": "CC BY 4.0",
+  "License": "CC-BY-4.0",
   "Name": "Philadelphia Neurodevelopmental Cohort template",
   "ReferencesAndLinks": [
-    "https://doi.org/10.1016/j.neuroimage.2015.03.056"
+    "https://doi.org/10.1016/j.neuroimage.2015.03.056",
+    "https://doi.org/10.1016/j.neuroimage.2010.09.025",
+    "https://github.com/PennBBL/pncReproc2015Scripts"
   ],
   "Species": "Homo sapiens",
-  "TemplateFlowVersion": "1.0.0",
+  "TemplateFlowVersion": "2.0.0",
   "res": {
-    "01": {
+    "1": {
       "origin": [
         -95.89820098876953,
         -120.93399811,
@@ -48,7 +50,7 @@
         1.0
       ]
     },
-    "02": {
+    "2": {
       "origin": [
         -95.89820098876953,
         -120.93399811,
