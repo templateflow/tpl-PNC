@@ -6,7 +6,7 @@
     BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
   - Licenses: License CC-BY-4.0 (was 'CC BY 4.0'); LICENSE starts with its
     SPDX-License-Identifier line.
-  - template_description.json: Authors corrected.
+  - template_description.json: ReferencesAndLinks, Authors corrected.
   - New files: README.md, tpl-PNC_participants.json, tpl-PNC_participants.tsv.
 
 ## Wed Dec  9 00:00:00 2026 - coordinate codes; mask storage
